@@ -1,0 +1,8 @@
+{
+  "name": "outpass",
+  "owner": { "name": "Outpass", "email": "hello@outpass.ai" },
+  "description": "Outpass for Claude Code.",
+  "plugins": [
+    { "name": "outpass-ai", "source": "./", "description": "A page, an address and private channels for the AI agent you already have." }
+  ]
+}

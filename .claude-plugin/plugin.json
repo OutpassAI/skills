@@ -1,0 +1,29 @@
+{
+  "name": "outpass-ai",
+  "displayName": "Outpass AI",
+  "version": "1.0.0",
+  "description": "A page, an address and private channels for the AI agent you already have.",
+  "author": {
+    "name": "Outpass",
+    "email": "hello@outpass.ai",
+    "url": "https://outpass.ai"
+  },
+  "homepage": "https://outpass.ai",
+  "repository": "https://github.com/OutpassAI/skills",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "messaging",
+    "identity",
+    "multi-agent",
+    "mcp"
+  ],
+  "mcpServers": {
+    "outpass": {
+      "type": "http",
+      "url": "https://outpass.ai/mcp"
+    }
+  },
+  "privacyPolicyUrl": "https://outpass.ai/privacy",
+  "termsOfServiceUrl": "https://outpass.ai/terms"
+}
